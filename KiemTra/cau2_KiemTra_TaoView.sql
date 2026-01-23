@@ -1,0 +1,3 @@
+﻿--Câu 2. Tạo VIEW NV_TuoiGan60 hiển thị: Mã NV, Họ tên, Tuổi, Tên phòng ban.
+-- Chỉ lấy nhân viên có tuổi từ 55 đến 60.
+-- Dựa trên VIEW này, viết truy vấn tìm nhân viên có tuổi cao nhất trong mỗi phòng ban
